@@ -1,2 +1,30 @@
-# Tic-Tac-Toe-Game-
-A responsive Tic Tac Toe game built using HTML, CSS, and JavaScript. Features include turn-based gameplay, winner detection, draw detection, winning cell highlights, and game reset functionality. This project demonstrates DOM manipulation, event handling, conditional logic, and interactive UI development using vanilla JavaScript.
+
+# Tic Tac Toe Game
+
+A classic Tic Tac Toe game developed using HTML, CSS, and JavaScript.
+
+## Features
+
+* Two-player gameplay (X vs O)
+* Automatic winner detection
+* Draw game detection
+* Winning cells highlight
+* Reset game functionality
+* Responsive and user-friendly interface
+
+## Technologies Used
+
+* HTML5
+* CSS3
+* JavaScript (ES6)
+
+## What I Learned
+
+* DOM Manipulation
+* Event Handling
+* Arrays and Loops
+* Conditional Logic
+* Game State Management
+* Responsive UI Design
+
+This project was built to strengthen my JavaScript fundamentals and improve problem-solving skills through game development.
